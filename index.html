@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ClearSight AI — AI-Assisted Diabetic Retinopathy Screening</title>
+<meta name="description" content="ClearSight AI expands access to diabetic eye screening with offline-first, multilingual artificial intelligence — earlier detection, fairer access, healthier futures." />
+<meta name="author" content="Paritosh P Kanada" />
+<meta name="theme-color" content="#173D32" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="ClearSight AI — Clearer Tomorrows" />
+<meta property="og:description" content="Expanding access to diabetic eye screening with artificial intelligence." />
+<meta property="og:site_name" content="ClearSight AI" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="#home" aria-label="ClearSight AI home">
+      <svg class="brand__mark" viewBox="0 0 48 28" aria-hidden="true"><path d="M24 2C11 2 2 14 2 14s9 12 22 12 22-12 22-12S37 2 24 2Z" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="24" cy="14" r="6.5" fill="currentColor"/><circle cx="24" cy="14" r="2.4" fill="#F5F1E8"/></svg>
+      <span class="brand__name">ClearSight <em>AI</em></span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#problem">The Problem</a>
+      <a href="#eye">The Eye</a>
+      <a href="#how">How It Works</a>
+      <a href="#research">Research</a>
+      <a href="#impact">Impact</a>
+      <a href="#about">About</a>
+      <a href="ar.html" class="nav__cta">Explore AR</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <canvas class="hero__canvas" id="irisCanvas" aria-hidden="true"></canvas>
+  <div class="hero__inner">
+    <p class="kicker reveal">AI-Assisted Diabetic Retinopathy Screening</p>
+    <h1 class="hero__title reveal"><span>Clearer</span><span>Tomorrows</span></h1>
+    <p class="hero__lede reveal">Expanding access to diabetic eye screening with artificial intelligence — earlier detection, fairer access, healthier futures.</p>
+    <div class="hero__cta reveal">
+      <a href="#journey" class="btn btn--solid">Explore the Experience</a>
+      <a href="#ar" class="btn btn--ghost">Experience the AR →</a>
+    </div>
+    <ul class="hero__chips reveal" aria-hidden="true">
+      <li>Earlier Detection</li><li>Fairer Access</li><li>Healthier Futures</li>
+    </ul>
+  </div>
+  <div class="hero__scroll" aria-hidden="true"><span></span>Scroll</div>
+</section>
+
+<!-- ============ APPLE-STYLE PINNED JOURNEY ============ -->
+<section class="journey" id="journey">
+  <div class="journey__sticky">
+    <div class="journey__viz" id="journeyViz" aria-hidden="true">
+      <div class="jlayer jlayer--glow"></div>
+      <div class="jlayer jlayer--iris"></div>
+      <div class="jlayer jlayer--pupil"></div>
+      <div class="jlayer jlayer--retina">
+        <span class="jdot" style="top:30%;left:34%"></span>
+        <span class="jdot jdot--bright" style="top:62%;left:68%"></span>
+        <span class="jdot" style="top:70%;left:40%"></span>
+        <span class="jdot jdot--bright" style="top:38%;left:72%"></span>
+        <span class="jdot" style="top:52%;left:24%"></span>
+      </div>
+    </div>
+    <div class="journey__caps">
+      <p class="jcap" data-from="0"    data-to="0.26">This is the <em>human eye</em>.</p>
+      <p class="jcap" data-from="0.26" data-to="0.52">Light travels inward, to the retina.</p>
+      <p class="jcap" data-from="0.52" data-to="0.78">The retina — where <em>diabetic retinopathy</em> begins.</p>
+      <p class="jcap" data-from="0.78" data-to="1.02">ClearSight AI reads it — in <em>seconds</em>.</p>
+    </div>
+    <div class="journey__rm">From the surface of the eye to the retina — where AI looks for the earliest signs of disease.</div>
+    <div class="journey__progress" aria-hidden="true"><span id="journeyBar"></span></div>
+  </div>
+</section>
+
+<!-- ============ PROBLEM ============ -->
+<section class="section section--light" id="problem">
+  <div class="wrap">
+    <p class="eyebrow reveal">01 · A Global Challenge</p>
+    <h2 class="h2 reveal">A growing need for eye care</h2>
+    <p class="lead reveal">Diabetic retinopathy (DR) is a leading cause of preventable blindness. Many people are never screened in time — especially where specialists are scarce.</p>
+    <div class="stats">
+      <div class="stat reveal"><div class="stat__num" data-count="589" data-suffix=" M">0</div><p class="stat__label">adults live with diabetes worldwide (2024) — about 1 in 9 adults<sup>1</sup></p></div>
+      <div class="stat reveal"><div class="stat__num stat__num--text">1 in 3</div><p class="stat__label">people with diabetes may develop diabetic retinopathy in their lifetime</p></div>
+      <div class="stat reveal"><div class="stat__num stat__num--text">Many</div><p class="stat__label">do not get screened in time for early, sight-saving treatment</p></div>
+    </div>
+    <div class="mini-grid">
+      <div class="mini reveal"><span class="mini__ico" aria-hidden="true">◴</span>Limited access to eye-care specialists</div>
+      <div class="mini reveal"><span class="mini__ico" aria-hidden="true">◑</span>Late detection can lead to vision loss</div>
+      <div class="mini reveal"><span class="mini__ico" aria-hidden="true">◧</span>Higher barriers in low- and middle-income countries</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTERACTIVE EYE ============ -->
+<section class="section section--forest" id="eye">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--light reveal">Explore the Human Eye</p>
+    <h2 class="h2 h2--light reveal">Tap a part to learn how sight works</h2>
+    <p class="lead lead--light reveal">The same anatomy you'll explore in 3D in the AR experience. ClearSight AI analyses the retina — the light-sensitive layer where diabetic retinopathy first appears.</p>
+    <div class="eye-explorer">
+      <div class="eye-explorer__stage reveal">
+        <svg viewBox="0 0 440 340" class="eye-svg" role="img" aria-label="Cross-section of the human eye">
+          <defs>
+            <radialGradient id="vit" cx="45%" cy="50%" r="70%"><stop offset="0%" stop-color="#1f5244"/><stop offset="100%" stop-color="#102A24"/></radialGradient>
+            <linearGradient id="retg" x1="0" x2="1"><stop offset="0%" stop-color="#B99A67"/><stop offset="100%" stop-color="#8f6f3e"/></linearGradient>
+          </defs>
+          <circle cx="210" cy="170" r="150" fill="url(#vit)" stroke="#A8B6A0" stroke-width="2"/>
+          <path d="M360 170 a150 150 0 0 1 -150 150 150 150 0 0 1 -150 -150" fill="none" stroke="url(#retg)" stroke-width="10" opacity="0.85"/>
+          <path d="M60 170 a150 150 0 0 1 32 -92" fill="none" stroke="#DCE5D8" stroke-width="7"/>
+          <ellipse cx="96" cy="170" rx="20" ry="42" fill="#DCE5D8" opacity="0.85"/>
+          <ellipse cx="78" cy="170" rx="12" ry="30" fill="#A8B6A0" opacity="0.6"/>
+          <path d="M360 190 q40 10 64 32" fill="none" stroke="#B99A67" stroke-width="12" stroke-linecap="round"/>
+          <g class="hotspots">
+            <circle class="hot" data-part="cornea" cx="74" cy="170" r="12"/>
+            <circle class="hot" data-part="lens" cx="108" cy="170" r="12"/>
+            <circle class="hot" data-part="retina" cx="322" cy="118" r="12"/>
+            <circle class="hot" data-part="macula" cx="340" cy="178" r="12"/>
+            <circle class="hot" data-part="optic" cx="408" cy="214" r="12"/>
+          </g>
+        </svg>
+      </div>
+      <aside class="eye-explorer__info reveal" id="eyeInfo" aria-live="polite">
+        <span class="eye-explorer__tag" id="eyeTag">Retina</span>
+        <h3 id="eyeName">The Retina</h3>
+        <p id="eyeDesc">A highly sensitive layer at the back of the eye. It converts light into electrical signals sent to the brain — and it's where diabetic retinopathy first shows up, which is why AI analyses it.</p>
+        <p class="eye-explorer__hint">Tap the glowing points on the eye →</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section section--light" id="how">
+  <div class="wrap">
+    <p class="eyebrow reveal">02 · How It Works</p>
+    <h2 class="h2 reveal">From a retinal image to actionable insight</h2>
+    <div class="steps">
+      <article class="step reveal"><span class="step__n">01</span><h3>Image Capture</h3><p>A retinal photograph is taken using a fundus camera or portable device.</p></article>
+      <article class="step reveal"><span class="step__n">02</span><h3>AI Analysis</h3><p>AI analyses the image in seconds and flags the signs of diabetic retinopathy.</p></article>
+      <article class="step reveal"><span class="step__n">03</span><h3>Risk Assessment</h3><p>Generates a clear result: low, moderate or high risk.</p></article>
+      <article class="step reveal"><span class="step__n">04</span><h3>Follow-up Care</h3><p>Patients at risk are referred to an eye specialist for further assessment.</p></article>
+    </div>
+    <div class="usp reveal">
+      <span class="usp__label">Our USP</span>
+      <p>ClearSight AI is <strong>offline-first and multilingual</strong>, built for rural and low-resource clinics — AI screening that works <strong>where eye specialists aren't</strong>, on a phone or portable camera, with results in seconds.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HEALTHY vs DIABETIC ============ -->
+<section class="section section--pale" id="compare">
+  <div class="wrap">
+    <p class="eyebrow reveal">See the difference</p>
+    <h2 class="h2 reveal">Healthy retina vs diabetic retinopathy</h2>
+    <p class="lead reveal">Drag the handle to compare. In diabetic retinopathy the retina develops microaneurysms, haemorrhages and exudates — the exact markers AI is trained to detect.</p>
+    <div class="compare">
+      <div class="compare__frame">
+        <div class="retina retina--diabetic" aria-hidden="true"><span class="retina__caption">Diabetic Retina</span></div>
+        <div class="compare__top" id="compareTop">
+          <div class="retina retina--healthy" aria-hidden="true"><span class="retina__caption">Healthy Retina</span></div>
+        </div>
+        <input type="range" min="0" max="100" value="55" class="compare__range" id="compareRange" aria-label="Compare healthy and diabetic retina" />
+        <div class="compare__handle" id="compareHandle" aria-hidden="true">⇆</div>
+      </div>
+      <div class="compare__keys">
+        <ul class="keylist keylist--good"><li>Clear blood vessels</li><li>No leakage</li><li>Normal appearance</li></ul>
+        <ul class="keylist keylist--bad"><li>Microaneurysms</li><li>Haemorrhages</li><li>Exudates &amp; abnormal vessels</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESEARCH ============ -->
+<section class="section section--light" id="research">
+  <div class="wrap">
+    <p class="eyebrow reveal">03 · Research</p>
+    <h2 class="h2 reveal">Evidence &amp; market analysis</h2>
+    <p class="lead reveal">AI screening can be accurate and improve access — but real-world results depend on the setting.</p>
+    <div class="stats stats--three">
+      <div class="stat reveal"><div class="stat__num" data-count="93" data-suffix="%">0</div><p class="stat__label">pooled sensitivity for referable DR (AI screening, ~90–95% across meta-analyses)<sup>4</sup></p></div>
+      <div class="stat reveal"><div class="stat__num" data-count="35.9" data-suffix="%" data-dec="1">0</div><p class="stat__label">follow-up attendance within 8 weeks (AI-supported arm, randomised trial)</p></div>
+      <div class="stat reveal"><div class="stat__num" data-count="38" data-suffix="%">0</div><p class="stat__label">ungradable image rate in rural India (offline AI model, real-world study)</p></div>
+    </div>
+    <h3 class="sub reveal">Existing AI solutions</h3>
+    <div class="table-wrap reveal">
+      <table class="market">
+        <thead><tr><th>Product</th><th>Key features</th><th>Strengths</th><th>Limitations</th></tr></thead>
+        <tbody>
+          <tr><td><strong>EyeArt</strong><span>Eyenuk</span></td><td>Automated DR detection</td><td>First FDA-cleared AI to flag both more-than-mild <em>and</em> vision-threatening DR in one test</td><td>Performance can vary across some populations</td></tr>
+          <tr><td><strong>IDx-DR / LumineticsCore</strong><span>Digital Diagnostics</span></td><td>Autonomous AI diagnosis</td><td>First FDA-authorised autonomous AI (2018); fast point-of-care result</td><td>Needs good image quality; tied to specific cameras</td></tr>
+          <tr><td><strong>Retmarker</strong><span>Retmarker, Portugal</span></td><td>Automated DR grading over time</td><td>Proven in national screening programmes; cost-effective</td><td>Less effective for non-DR eye conditions</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IMPACT ============ -->
+<section class="section section--forest" id="impact">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--light reveal">04 · Impact &amp; Vision</p>
+    <h2 class="h2 h2--light reveal">Bridging the gap between screening and care</h2>
+    <div class="impact-grid">
+      <div class="impact reveal"><h3>Opportunities</h3><ul><li>Mobile &amp; portable screening for rural areas</li><li>Multilingual &amp; offline functionality</li><li>Stronger referral &amp; follow-up systems</li><li>Expanded detection of other eye conditions</li></ul><p class="impact__need">Needs: fundus cameras · cloud compute · clinical partners · ophthalmologist oversight</p></div>
+      <div class="impact reveal"><h3>Our vision</h3><ul><li>Greater access to eye care</li><li>Fewer cases of preventable vision loss</li><li>Lower long-term healthcare costs</li><li>A fairer, healthier future worldwide</li></ul></div>
+      <div class="impact reveal"><h3>Challenges &amp; ethics</h3><ul><li>Data privacy &amp; security</li><li>Bias &amp; fairness across populations</li><li>AI should aid, not replace, clinicians</li><li>Image quality &amp; infrastructure</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AR ============ -->
+<section class="section section--pale" id="ar">
+  <div class="wrap ar">
+    <div class="ar__text reveal">
+      <p class="eyebrow">05 · AR Experience</p>
+      <h2 class="h2">Bring the eye to life</h2>
+      <p class="lead">Explore a rotatable 3D eye, peel back its layers, see what the AI sees on a retinal scan, and test yourself with a quick quiz — right in your browser, on any device.</p>
+      <a href="ar.html" class="btn btn--solid">Launch the AR Experience ✦</a>
+      <p class="ar__note">Runs in your browser — no app required. Best on a phone or tablet.</p>
+    </div>
+    <div class="ar__phone reveal" aria-hidden="true">
+      <div class="phone">
+        <div class="phone__notch"></div>
+        <div class="phone__screen">
+          <div class="phone__eye"></div>
+          <p class="phone__brand">ClearSight AI</p>
+          <p class="phone__tag">Explore · Learn · Understand</p>
+          <span class="phone__btn">Start AR Experience</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT / REFERENCES ============ -->
+<section class="section section--light" id="about">
+  <div class="wrap">
+    <p class="eyebrow reveal">06 · About</p>
+    <h2 class="h2 reveal">About the project</h2>
+    <p class="lead reveal">ClearSight AI is an academic investigation into how AI-assisted diabetic retinopathy screening can expand access to eye care, reduce preventable blindness, and support — not replace — clinicians.</p>
+    <div class="about-grid">
+      <div class="about-card reveal"><h3>Goals</h3><ul><li>Understand the technology</li><li>Analyse the evidence</li><li>Identify challenges &amp; ethics</li><li>Explore opportunities</li></ul></div>
+      <div class="about-card reveal"><h3>References</h3>
+        <ol class="refs">
+          <li><a href="https://idf.org/news-and-resources/news/idf-diabetes-atlas-11th-edition/" target="_blank" rel="noopener">IDF Diabetes Atlas, 11th ed. (2025)</a> — 589M adults with diabetes.</li>
+          <li><a href="https://www.businesswire.com/news/home/20200805005495/en/" target="_blank" rel="noopener">Eyenuk EyeArt — FDA clearance (2020).</a></li>
+          <li><a href="https://www.digitaldiagnostics.com/resources/insights/lumineticscore-engineered-by-digital-diagnostics-early-detection-of-diabetic-retinopathy-using-ai/" target="_blank" rel="noopener">Digital Diagnostics IDx-DR / LumineticsCore</a> — first FDA-authorised autonomous AI (2018).</li>
+          <li><a href="https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1519768/full" target="_blank" rel="noopener">Meta-analyses of AI DR screening</a> — pooled sensitivity ~90–95%.</li>
+          <li><a href="https://nice.org.uk/advice/mib265/chapter/The-technologies" target="_blank" rel="noopener">NICE Medtech Briefing MIB265</a> — AI technologies for detecting DR.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <div class="footer__cta reveal">
+      <p class="footer__eyebrow">ClearSight AI</p>
+      <h2 class="footer__big">Earlier eyes,<br><em>brighter tomorrows.</em></h2>
+    </div>
+
+    <div class="footer__grid">
+      <div class="footer__col footer__col--brand">
+        <div class="brand brand--footer">
+          <svg class="brand__mark" viewBox="0 0 48 28" aria-hidden="true"><path d="M24 2C11 2 2 14 2 14s9 12 22 12 22-12 22-12S37 2 24 2Z" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="24" cy="14" r="6.5" fill="currentColor"/><circle cx="24" cy="14" r="2.4" fill="#102A24"/></svg>
+          <span class="brand__name">ClearSight <em>AI</em></span>
+        </div>
+        <p class="footer__desc">An academic project by <strong>Paritosh P Kanada</strong> · University of Liverpool. A TapCards LLC initiative exploring accessible, AI-assisted eye screening.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#problem">The Problem</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li><a href="#ar">AR Experience</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@tapcardsllc.com">info@tapcardsllc.com</a></li>
+          <li><a href="tel:+919327565305">+91 93275 65305 <small>India</small></a></li>
+          <li><a href="tel:+16238871002">+1 (623) 887 1002 <small>US</small></a></li>
+          <li><a href="https://wa.me/919686947147" target="_blank" rel="noopener">+91 96869 47147 <small>WhatsApp</small></a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>TapCards LLC</h4>
+        <ul class="footer__addr">
+          <li>1209 Mountain Road Pl NE, STE N<br>Albuquerque, NM 87110, USA</li>
+          <li>MG Road<br>Bengaluru, Karnataka, India</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bar">
+      <p>© <span id="year">2026</span> TapCards LLC. All rights reserved.</p>
+      <p class="footer__legal">Academic project for educational purposes. Statistics are cited in the References; AI-screening figures reflect published meta-analyses and vary by setting.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
