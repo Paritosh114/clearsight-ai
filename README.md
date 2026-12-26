@@ -1,3 +1,5 @@
+![ClearSight AI](docs/cover.jpg)
+
 # ClearSight AI
 
 **Expanding access to diabetic eye screening — earlier detection, fairer access, healthier futures.**
@@ -8,7 +10,9 @@ preventable blindness) earlier and in places where specialists are scarce. The s
 problem, lets you explore the human eye in 3D, shows what an AI screen looks for on a retina, and
 finishes with a short knowledge quiz.
 
-🔗 **Live AR experience:** https://paritosh.tapcardss.com/ar.html
+**Live:** [Landing page](https://paritosh114.github.io/clearsight-ai/) · [AR experience](https://paritosh114.github.io/clearsight-ai/ar.html)
+
+> **Concept and education only.** The AI screen is a simulation with sample results. It is not a medical device and does not diagnose anything.
 
 ---
 
@@ -32,7 +36,7 @@ finishes with a short knowledge quiz.
 - **[Three.js](https://threejs.org/)** for the real-time 3D eye (procedural geometry + canvas
   textures, `OrbitControls`, physically-based materials).
 - **[`<model-viewer>`](https://modelviewer.dev/)** with on-the-fly glTF/USDZ export for cross-platform AR.
-- Self-hosted type pairing of **Playfair Display** and **Inter**.
+- Type pairing of **Playfair Display** and **Inter**.
 
 ## Run it locally
 
